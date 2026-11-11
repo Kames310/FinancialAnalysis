@@ -4,17 +4,17 @@ Analysis Performed
 
 The project contains SQL queries covering the following areas:
 
-Data exploration — Counted the total rows in the dataset.
+Data exploration - Counted the total rows in the dataset.
 
-Database inspection — Listed database tables and examined column names, data types and nullability.
+Database inspection - Listed database tables and examined column names, data types and nullability.
 
-Data preview — Retrieved sample records and identified distinct products.
+Data preview - Retrieved sample records and identified distinct products.
 
-Overall financial summary — Calculated total sales, cost of goods sold (COGS) and total profit.
+Overall financial summary - Calculated total sales, cost of goods sold (COGS) and total profit.
 
-Country-level analysis — Compared sales and profit across countries.
+Country-level analysis - Compared sales and profit across countries.
 
-Profit margin analysis — Calculated profit margin percentages and ranked countries by total profit and profit margin.
+Profit margin analysis - Calculated profit margin percentages and ranked countries by total profit and profit margin.
 
 #SQL Skills Demonstrated
 

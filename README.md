@@ -37,3 +37,8 @@ France ranked highest in total profit in my analysis.
 Germany ranked highest in profit margin in my analysis.
 
 These findings are specific to the sample dataset used in this project.
+## SQL Query Results
+
+### Sales and Profit Analysis
+
+![Sales and Profit Analysis](screenshots/financialAnalysis screenshots.png)

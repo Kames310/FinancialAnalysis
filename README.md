@@ -41,4 +41,4 @@ These findings are specific to the sample dataset used in this project.
 
 ### Sales and Profit Analysis
 
-![Sales and Profit Analysis](screenshots/financialAnalysis screenshots.png)
+[Sales and Profit Analysis](screenshots/financialAnalysis screenshots.png)
